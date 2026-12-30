@@ -63,8 +63,14 @@ See [model integration](docs/model-integration.md). Hosted medical models are no
 
 Every entity and research assertion in the fixture is invented; paths are not real oncology evidence. No Neo4j server, real publications, treatment ranking or clinical claims included.
 
-## Author and disclosure
+## About the Developer
 
-Satya Lannistark · [Portfolio](https://www.satyalannistark.de) · [GitHub](https://github.com/satya-lannistark).
+**Satya Lannistark — Medical AI Engineer**
 
-This is a new, AI-assisted independent portfolio implementation. The results describe only this repository's reproducible synthetic experiments, not previous or employer-owned research. See [license](LICENSE).
+Independent research and engineering project within the Healthcare Intelligence Lab, exploring evidence-traceable graph retrieval and provenance-aware biomedical knowledge representation.
+
+Development incorporates AI-assisted engineering tools. The repository includes executable synthetic demonstrations, automated tests and documented verification. The local software verification suite was executed by Satya Lannistark.
+
+All experiments use synthetic data. No employer-owned research assets or confidential patient information are included.
+
+[Portfolio](https://www.satyalannistark.de) · [GitHub](https://github.com/satya-lannistark) · [MIT License](LICENSE)
