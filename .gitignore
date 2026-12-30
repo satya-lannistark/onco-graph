@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.env
+.env.*
+models/
+weights/
+*.safetensors
+*.gguf
+.DS_Store

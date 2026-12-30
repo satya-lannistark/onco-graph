@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "status": "found",
+  "paths": [
+    {
+      "target": "STUDY-42",
+      "label": "fictional study 42",
+      "edges": [
+        {
+          "from": "MARKER-A",
+          "relation": "associated_with",
+          "to": "GENE-X",
+          "source": "fixture-1"
+        },
+        {
+          "from": "GENE-X",
+          "relation": "represented_in",
+          "to": "COHORT-1",
+          "source": "fixture-2"
+        },
+        {
+          "from": "COHORT-1",
+          "relation": "described_by",
+          "to": "STUDY-42",
+          "source": "fixture-3"
+        }
+      ],
+      "source_ids": [
+        "fixture-1",
+        "fixture-2",
+        "fixture-3"
+      ]
+    }
+  ],
+  "qualification": "Entire graph is fictional; no medical evidence"
+}
